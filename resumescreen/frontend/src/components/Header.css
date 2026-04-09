@@ -1,0 +1,127 @@
+/* Header.css
+   Author: Om Naik <omnaik6969@gmail.com> */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(12, 12, 14, 0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ── Brand ──────────────────────────────────────── */
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: none;
+  padding: 6px 10px;
+  border-radius: var(--r-md);
+  transition: background var(--ease-fast);
+}
+.header-brand:hover { background: rgba(255,255,255,0.04); }
+
+.brand-icon { font-size: 22px; line-height: 1; }
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.brand-name {
+  font-size: 18px;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.brand-tagline {
+  font-size: 10px;
+  color: var(--gold);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* ── Nav ────────────────────────────────────────── */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-back {
+  background: none;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--ease-fast);
+}
+.nav-back:hover {
+  color: var(--text-primary);
+  border-color: var(--border-normal);
+  background: var(--ink-600);
+}
+
+.nav-gh {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-sm);
+  background: var(--ink-700);
+  transition: all var(--ease-fast);
+}
+.nav-gh:hover {
+  color: var(--text-primary);
+  border-color: var(--border-normal);
+  background: var(--ink-600);
+}
+
+.header-ai-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  background: var(--gold-dim);
+  border: 1px solid var(--border-normal);
+  border-radius: 100px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gold-light);
+  letter-spacing: 0.03em;
+}
+
+.ai-dot {
+  width: 6px; height: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+  box-shadow: 0 0 6px var(--gold);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@media (max-width: 600px) {
+  .brand-tagline { display: none; }
+  .header-ai-badge { display: none; }
+}

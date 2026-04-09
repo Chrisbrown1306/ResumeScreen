@@ -1,0 +1,226 @@
+/* CandidateCard.css
+   Author: Om Naik <omnaik6969@gmail.com> */
+
+.candidate-card {
+  padding: 18px 20px;
+  cursor: pointer;
+  transition: all var(--ease-med);
+  border-color: var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.candidate-card:hover {
+  border-color: var(--border-subtle);
+  background: var(--ink-600);
+}
+
+.candidate-card.selected {
+  border-color: var(--border-normal);
+  background: var(--ink-600);
+  box-shadow: var(--shadow-gold);
+}
+
+/* ── Main Row ────────────────────────────────────── */
+.cc-main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cc-rank {
+  width: 28px;
+  text-align: center;
+  flex-shrink: 0;
+}
+.rank-medal { font-size: 16px; }
+
+/* ── Info ────────────────────────────────────────── */
+.cc-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cc-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cc-name {
+  font-size: 17px;
+  color: var(--text-primary);
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+
+.method-badge { font-size: 10px !important; }
+
+.cc-email {
+  font-size: 12px;
+  color: var(--gold);
+  font-family: var(--font-mono);
+  text-decoration: none;
+  transition: color var(--ease-fast);
+}
+.cc-email:hover { color: var(--gold-light); text-decoration: underline; }
+
+.cc-meta {
+  font-size: 11px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+/* ── Score Big ───────────────────────────────────── */
+.cc-score-big {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.score-number {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+.score-outof {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+/* ── Actions ─────────────────────────────────────── */
+.cc-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.cc-btn {
+  width: 30px; height: 30px;
+  display: flex; align-items: center; justify-content: center;
+  background: none;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-sm);
+  font-size: 13px;
+  color: var(--text-muted);
+  transition: all var(--ease-fast);
+}
+.cc-btn:hover { color: var(--text-primary); border-color: var(--border-normal); background: var(--ink-500); }
+.cc-rescore:hover { color: var(--emerald); border-color: rgba(46,204,135,0.3); }
+.cc-del:hover { color: var(--rose); border-color: rgba(244,63,94,0.3); background: var(--rose-dim); }
+.cc-expand { font-size: 10px; }
+.cc-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.cc-confirm-del { display: flex; gap: 4px; }
+.cc-del-yes {
+  width: 26px; height: 26px;
+  background: var(--rose-dim); color: var(--rose);
+  border: 1px solid rgba(244,63,94,0.3);
+  border-radius: var(--r-sm);
+  font-size: 12px; font-weight: 700;
+  transition: all var(--ease-fast);
+}
+.cc-del-yes:hover { background: rgba(244,63,94,0.22); }
+.cc-del-no {
+  width: 26px; height: 26px;
+  background: none; color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-sm); font-size: 12px;
+}
+
+/* ── Expanded ────────────────────────────────────── */
+.cc-expanded { margin-top: 16px; }
+
+.cc-feedback {
+  background: var(--ink-800);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-lg);
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.feedback-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.feedback-icon { font-size: 16px; }
+.feedback-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--gold);
+}
+
+.feedback-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  white-space: pre-line;
+}
+
+/* ── Resume Preview ──────────────────────────────── */
+.cc-resume-preview {
+  background: var(--ink-900);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+}
+
+.resume-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: var(--ink-800);
+  border-bottom: 1px solid var(--border-hairline);
+}
+.resume-preview-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+}
+
+.resume-preview-body {
+  padding: 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* ── Re-score Button ─────────────────────────────── */
+.cc-rescore-full {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 18px;
+  background: var(--emerald-dim);
+  color: var(--emerald);
+  border: 1px solid rgba(46,204,135,0.25);
+  border-radius: var(--r-md);
+  font-size: 12px;
+  font-weight: 600;
+  transition: all var(--ease-fast);
+}
+.cc-rescore-full:hover:not(:disabled) {
+  background: rgba(46,204,135,0.2);
+  border-color: rgba(46,204,135,0.45);
+}
+.cc-rescore-full:disabled { opacity: 0.6; cursor: not-allowed; }
