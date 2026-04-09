@@ -182,7 +182,7 @@ vercel deploy
 
 **Om Naik**
 - Email: [omnaik6969@gmail.com](mailto:omnaik6969@gmail.com)
-- GitHub: [@omnaik6969](https://github.com/omnaik6969)
+- GitHub: [@omnaik6969](https://github.com/Chrisbrown1306/ResumeScreen)
 
 ---
 
